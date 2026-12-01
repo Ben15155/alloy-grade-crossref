@@ -4,9 +4,11 @@ Open reference mapping **Chinese GB cast aluminum (ZL, GB/T 1173)** and **magnes
 alloy grades to their **nearest ASTM/AA, EN 1706/1753 and JIS equivalents** — matched **by chemical
 composition, not by name** (the mistake most online tables make).
 
-📄 **Browsable table:** see the GitHub Pages site for this repo · 📊 **Machine-readable:** [`alloy-grade-crossref.csv`](alloy-grade-crossref.csv)
+**Browsable table:** [search or filter the GitHub Pages table](https://ben15155.github.io/alloy-grade-crossref/) · **Machine-readable:** [`alloy-grade-crossref.csv`](alloy-grade-crossref.csv)
 
-> Compiled and maintained by **[YIRUI Alloy](https://yiruialloy.com)** — a magnesium & aluminum alloy
+The CSV includes all 22 grades and a `guide_url` for each row.
+
+> Compiled and maintained by **[YIRUI Alloy](https://yiruialloy.com/)** — a magnesium & aluminum alloy
 > casting manufacturer in Jiaozuo, China (since 2006). Full guide with composition notes:
 > <https://yiruialloy.com/chinese-gb-casting-alloy-western-equivalents/>
 
@@ -49,7 +51,7 @@ are genuinely exact: **ZM1 → ZK51A** and **ZM2 → ZE41A**. The single binding
 
 ## License
 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) — free to reuse **with attribution to
-[YIRUI Alloy (yiruialloy.com)](https://yiruialloy.com)**.
+[YIRUI Alloy (yiruialloy.com)](https://yiruialloy.com/)**.
 
 ## Contributing
 Found a better composition match or a GB/T 1177-2018 impurity-ceiling correction? Open an issue or PR with the
