@@ -1,11 +1,9 @@
 # Magnesium casting RFQ notes (sand / low-pressure / gravity / investment)
 
 For buyers and design engineers specifying **magnesium castings**. Routes covered: low-pressure
-resin sand (including 3D-printed sand molds), gravity permanent mold, and investment (lost-wax).
+resin sand (including 3D-printed sand molds), gravity resin sand, and investment (lost-wax).
 
-Out of scope: extrusion, sacrificial anodes, and high-pressure die casting. Gravity permanent
-mold is a gravity pour into a metal mold (some buyers say "gravity die"). That is not
-high-pressure die casting.
+Out of scope: extrusion, sacrificial anodes, and high-pressure die casting. Gravity resin-sand casting uses bottom-gated furan sand molds and 3D-printed cores (up to ~1,400 kg / 1.4 t in aluminum and ~180 kg gross poured in magnesium LP sand).
 
 Equivalents below follow this repository: nearest grade **by composition**, not a guaranteed
 substitution. The binding document on an order is the material certificate.
@@ -15,7 +13,7 @@ substitution. The binding document on an order is the material certificate.
 | Route | What it is | Specify it when | Poor fit |
 |---|---|---|---|
 | Low-pressure resin sand, including 3D sand molds | Resin-bonded sand mold and cores, not clay/green sand. Metal fills from the bottom under low pressure and is held while the casting feeds. A 3D-printed sand mold or core is the same route without a pattern. | Medium to large parts, cored passages, wall-thickness changes, prototypes through moderate quantity, geometry that may still move. | You need investment-class as-cast tolerances on most dimensions. Machine critical faces and write the grade. |
-| Gravity permanent mold | Gravity pour into a reusable metal mold. | The shape releases from metal tooling and the quantity will repeat. | Complex sand cores, or a geometry that is still changing. |
+| Gravity resin sand | Bottom-gated pour into furan resin-bonded sand molds and 3D-printed cores. | Heavy structural housings (up to 1,400 kg / 1.4 t in Al ZL101A/A356), prototypes, and small-to-medium batches. | Ultra-thin 0.5 mm fins requiring lost-wax investment shells. |
 | Investment (lost-wax) | Wax or printed pattern, ceramic shell, then pour. | Smaller parts, thin sections, fine detail, surfaces you want near-net. | A large part, or a few rough prototypes where sand is enough. |
 
 "Low pressure" on this route means a controlled fill of a **sand** mold. It does not mean
@@ -27,7 +25,7 @@ walls than sand — confirm the section on the drawing instead of using a catalo
 
 ## When AZ91C is suitable for sand casting
 
-On a sand or gravity permanent-mold RFQ, write **AZ91C**. A bare "AZ91" does not fix the route
+On a sand or gravity resin-sand RFQ, write **AZ91C**. A bare "AZ91" does not fix the route
 or the purity variant. The GB/T 1177 grade is **ZM5**.
 
 | Item | Value |
@@ -79,7 +77,7 @@ Same grade numbers: CT6 and DCTG 6 are one callout.
 
 **CT4–CT6** are the grades typically written for investment castings. That is an industry
 specification band in the standard, not a YIRUI laboratory result and not a promise for a
-given part. Gravity permanent mold is often specified coarser. Sand — including low-pressure
+given part. Gravity resin sand is typically specified in ISO 8062-3 DCTG 9–11. Sand — including low-pressure
 resin sand and 3D sand molds — is coarser again. Put the grade on the drawing; do not assume
 CT4–CT6 for a sand route.
 

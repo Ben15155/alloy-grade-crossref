@@ -1,169 +1,231 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>GB/T 1173 &amp; GB/T 1177 Cast Alloy Composition Cross-Reference | YIRUI Alloy</title>
-  <meta name="description" content="Compare Chinese ZL and ZM cast-alloy grades with ASTM/AA, EN/ISO, and JIS composition references. Search 22 grades and download the CC BY 4.0 CSV.">
-  <link rel="canonical" href="https://ben15155.github.io/alloy-grade-crossref/">
-  <meta property="og:title" content="GB/T 1173 &amp; GB/T 1177 Cast Alloy Composition Cross-Reference">
-  <meta property="og:description" content="Compare Chinese ZL and ZM cast-alloy grades with ASTM/AA, EN/ISO, and JIS composition references. Search 22 grades and download the CC BY 4.0 CSV.">
-  <meta property="og:type" content="website">
-  <meta property="og:url" content="https://ben15155.github.io/alloy-grade-crossref/">
-  <style>
-    :root { color-scheme: light; --ink: #18252a; --muted: #45565b; --line: #cfdbdc; --tint: #edf3f2; --link: #075e60; --dark: #16343a; }
-    * { box-sizing: border-box; }
-    [hidden] { display: none !important; }
-    body { margin: 0; color: var(--ink); background: #f9fbfa; font: 1rem/1.55 system-ui, sans-serif; }
-    a { color: var(--link); text-underline-offset: .19em; }
-    :focus-visible { outline: 3px solid #b44c0b; outline-offset: 3px; }
-    .wrap { width: min(100% - 2rem, 78rem); margin-inline: auto; }
-    header { padding-block: 2.25rem 2rem; background: var(--dark); color: #fff; }
-    header a { color: #c6f2e8; }
-    h1 { font-size: clamp(1.85rem, 4.5vw, 3.05rem); line-height: 1.14; margin: .45rem 0 .9rem; max-width: 21em; }
-    h2 { font-size: 1.24rem; line-height: 1.3; margin: 0 0 .65rem; }
-    p { margin: 0 0 .7rem; max-width: 75ch; }
-    main { padding-block: 1.5rem 2rem; }
-    .note { border-left: 4px solid #247970; padding: .9rem 1rem; margin-bottom: 1.3rem; background: var(--tint); }
-    .note p:last-child, footer p:last-child { margin-bottom: 0; }
-    .controls { display: flex; gap: .85rem; flex-wrap: wrap; align-items: end; margin-block: 1rem .65rem; }
-    .control { display: grid; gap: .3rem; flex: 1 1 15rem; min-width: 0; font-weight: 600; }
-    input, select { width: 100%; min-height: 44px; padding: .48rem .65rem; color: var(--ink); background: #fff; border: 1px solid #6d8585; border-radius: .35rem; font: inherit; font-weight: 400; }
-    .results { margin-bottom: .65rem; color: var(--muted); font-size: .92rem; }
-    .table-wrap { overflow: auto; border: 1px solid var(--line); border-radius: .45rem; background: #fff; }
-    table { width: 100%; min-width: 64rem; border-collapse: collapse; font-size: .9rem; }
-    th, td { padding: .63rem .65rem; text-align: start; vertical-align: top; border-bottom: 1px solid var(--line); }
-    thead { color: #fff; background: #205156; }
-    tbody th { font-family: ui-monospace, monospace; }
-    tbody tr:nth-child(even) { background: #f2f7f6; }
-    tbody tr:last-child > * { border-bottom: 0; }
-    small { color: var(--muted); font-size: .82rem; }
-    .corrections { margin-block: 1.5rem 0; }
-    .corrections ul { padding-inline-start: 1.2rem; margin: .55rem 0 0; }
-    .corrections li { margin-bottom: .4rem; max-width: 85ch; }
-    footer { padding-block: 1.35rem 1.6rem; background: var(--tint); border-top: 1px solid var(--line); }
-    @media (max-width: 38rem) { header { padding-block: 1.6rem; } .wrap { width: calc(100% - 1.5rem); } }
-  </style>
-  <script type="application/ld+json">{
-  "@context": "https://schema.org",
-  "@type": "Dataset",
-  "@id": "https://ben15155.github.io/alloy-grade-crossref/#dataset",
-  "name": "GB/T 1173 & GB/T 1177 Cast Alloy Composition Cross-Reference",
-  "description": "Compare Chinese ZL and ZM cast-alloy grades with ASTM/AA, EN/ISO, and JIS composition references. Search 22 grades and download the CC BY 4.0 CSV.",
-  "url": "https://ben15155.github.io/alloy-grade-crossref/",
-  "inLanguage": "en",
-  "license": "https://creativecommons.org/licenses/by/4.0/",
-  "isAccessibleForFree": true,
-  "creator": {
-    "@type": "Organization",
-    "@id": "https://yiruialloy.com/#organization",
-    "name": "YIRUI Alloy",
-    "url": "https://yiruialloy.com/"
-  },
-  "distribution": {
-    "@type": "DataDownload",
-    "name": "Cast alloy composition cross-reference CSV",
-    "encodingFormat": "text/csv",
-    "contentUrl": "https://ben15155.github.io/alloy-grade-crossref/alloy-grade-crossref.csv"
-  }
-}</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>China GB ↔ Western Cast Alloy Grade Cross-Reference (by composition) — Aluminum &amp; Magnesium</title>
+<meta name="description" content="Open cross-reference of Chinese GB cast aluminum (ZL, GB/T 1173) and magnesium (ZM, GB/T 1177) alloy grades to their nearest ASTM/AA, EN and JIS equivalents — matched by chemical composition, not by name. Maintained by YIRUI Alloy.">
+<meta name="author" content="YIRUI Alloy (Jiaozuo Yirui Alloy Material Co., Ltd.)">
+<link rel="canonical" href="https://yiruialloy.com/chinese-gb-casting-alloy-western-equivalents/">
+<meta property="og:title" content="China GB ↔ Western Cast Alloy Grade Cross-Reference (by composition)">
+<meta property="og:description" content="ZL / ZM Chinese cast-alloy grades to ASTM/AA, EN, JIS equivalents — matched by composition. Open CSV &amp; JSON dataset, CC BY 4.0.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://ben15155.github.io/alloy-grade-crossref/">
+<style>
+ :root{--ink:#1a1c1e;--ink2:#525860;--line:#e3e6ea;--copper:#a86a3a;--navy:#0b1f33;--bg:#fff;--alt:#f7f8fa}
+ *{box-sizing:border-box}
+ body{font-family:-apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif;color:var(--ink);margin:0;line-height:1.55;background:var(--bg)}
+ .wrap{max-width:1060px;margin:0 auto;padding:32px 20px 64px}
+ header{border-bottom:3px solid var(--copper);padding-bottom:18px;margin-bottom:22px}
+ h1{font-size:1.72rem;margin:0 0 6px;color:var(--navy)}
+ .sub{color:var(--ink2);font-size:.97rem;margin:0}
+ .by{margin:12px 0 0;font-size:.93rem;color:var(--ink2)}
+ .by a{color:var(--copper);font-weight:600;text-decoration:none}
+ .by a:hover{text-decoration:underline}
+ .downloads{display:flex;flex-wrap:wrap;gap:10px;margin:14px 0 0}
+ .pill{display:inline-block;padding:5px 11px;border:1px solid var(--line);border-radius:6px;background:var(--alt);font-size:.84rem;color:var(--navy);text-decoration:none;font-weight:600}
+ .pill:hover{border-color:var(--copper);color:var(--copper)}
+ .search-bar{margin:18px 0 8px;display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+ .search-bar input{flex:1 1 280px;padding:10px 13px;border:1px solid #cbd2d9;border-radius:6px;font-size:.94rem;color:var(--ink)}
+ .search-bar input:focus{outline:none;border-color:var(--copper);box-shadow:0 0 0 2px rgba(168,106,58,.18)}
+ .search-meta{font-size:.84rem;color:var(--ink2)}
+ h2{font-size:1.18rem;margin:32px 0 10px;border-left:4px solid var(--copper);padding-left:10px;color:var(--navy)}
+ .table-wrap{overflow-x:auto;-webkit-overflow-scrolling:touch}
+ table{border-collapse:collapse;width:100%;font-size:.86rem;margin:8px 0;min-width:680px}
+ th,td{border:1px solid var(--line);padding:7px 9px;text-align:left;vertical-align:top}
+ th{background:var(--alt);font-weight:600;color:var(--navy)}
+ tbody tr:nth-child(even){background:#fafbfc}
+ tr.is-hidden{display:none}
+ code,b.g{font-family:ui-monospace,Menlo,monospace;font-weight:700}
+ .note{background:var(--alt);border:1px solid var(--line);border-radius:8px;padding:14px 16px;font-size:.9rem;color:var(--ink2);margin:16px 0}
+ ul{font-size:.9rem;color:var(--ink2);padding-left:20px}
+ li{margin-bottom:6px}
+ .grid-2{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:16px;margin:14px 0}
+ .card{border:1px solid var(--line);border-radius:8px;padding:14px 16px;background:#fff}
+ .card h3{margin:0 0 8px;font-size:.98rem;color:var(--navy)}
+ .card a{color:var(--copper);text-decoration:none;font-weight:500}
+ .card a:hover{text-decoration:underline}
+ .cite-box{background:#f5f7fa;border:1px solid var(--line);border-left:4px solid var(--navy);border-radius:6px;padding:12px 15px;font-size:.85rem;color:var(--ink2);margin:16px 0}
+ .cite-box code{font-weight:400;font-size:.82rem;word-break:break-word}
+ .cta{background:#fbf6f1;border:1px solid #ecd9c6;border-radius:10px;padding:16px 18px;margin:24px 0;font-size:.94rem}
+ .cta a{color:var(--copper);font-weight:600}
+ footer{margin-top:40px;border-top:1px solid var(--line);padding-top:18px;font-size:.84rem;color:var(--ink2)}
+ footer a{color:var(--copper);text-decoration:none}
+ footer a:hover{text-decoration:underline}
+</style>
+<script type="application/ld+json">
+{
+ "@context":"https://schema.org",
+ "@type":"Dataset",
+ "name":"China GB ↔ Western Cast-Alloy Grade Cross-Reference (by composition)",
+ "description":"Open cross-reference mapping Chinese GB cast aluminum (ZL, GB/T 1173) and cast magnesium (ZM, GB/T 1177) alloy grades to their nearest ASTM/AA, EN 1706/1753, and JIS equivalents, matched strictly by chemical composition rather than alloy naming conventions.",
+ "url":"https://ben15155.github.io/alloy-grade-crossref/",
+ "sameAs":["https://yiruialloy.com/chinese-gb-casting-alloy-western-equivalents/","https://github.com/ben15155/alloy-grade-crossref"],
+ "version":"2026.12",
+ "dateModified":"2026-12-06",
+ "license":"https://creativecommons.org/licenses/by/4.0/",
+ "isAccessibleForFree":true,
+ "keywords":["cast aluminum alloy","cast magnesium alloy","GB/T 1173","GB/T 1177","ZL101A","A356.0","EN AC-42100","ZM2","ZE41A","ZM5","AZ91C","alloy grade cross-reference"],
+ "creator":{
+   "@type":"Organization",
+   "name":"YIRUI Alloy",
+   "legalName":"Jiaozuo Yirui Alloy Material Co., Ltd.",
+   "alternateName":"焦作市益瑞合金材料有限公司",
+   "foundingDate":"2006-10-11",
+   "identifier":"91410823794265595X",
+   "url":"https://yiruialloy.com",
+   "sameAs":["https://yiruialloy.com","https://www.youtube.com/@YIRUIALLOY","https://github.com/ben15155/alloy-grade-crossref"]
+ },
+ "copyrightHolder":{
+   "@type":"Organization",
+   "name":"Jiaozuo Yirui Alloy Material Co., Ltd.",
+   "url":"https://yiruialloy.com"
+ },
+ "copyrightYear":2026,
+ "creditText":"YIRUI Alloy (Jiaozuo Yirui Alloy Material Co., Ltd.), https://yiruialloy.com/chinese-gb-casting-alloy-western-equivalents/",
+ "distribution":[
+   {"@type":"DataDownload","encodingFormat":"text/csv","contentUrl":"https://ben15155.github.io/alloy-grade-crossref/alloy-grade-crossref.csv"},
+   {"@type":"DataDownload","encodingFormat":"application/json","contentUrl":"https://ben15155.github.io/alloy-grade-crossref/alloy-grade-crossref.json"}
+ ]
+}
+</script>
 </head>
 <body>
-  <header>
-    <div class="wrap">
-      <a href="https://yiruialloy.com/">YIRUI Alloy</a>
-      <h1>Cast Alloy Composition Cross-Reference</h1>
-      <p>Compare China GB/T 1173 cast aluminum (ZL) and GB/T 1177 cast magnesium (ZM) with ASTM/AA, EN/ISO and JIS grades.</p>
-      <a href="alloy-grade-crossref.csv" download>Download CSV</a>
-    </div>
-  </header>
-  <main class="wrap">
-    <aside class="note" aria-label="How to use the composition comparisons">
-      <p>Matches are by chemical composition. Confirm the drawing, governing material standard and ordered product form before approving a substitution. The GB/T material certificate governs the supplied grade.</p>
-      <p>ZM1 → ZK51A is an exact composition match. ZM2 → ZE41A (Elektron RZ5) is an exact or near-exact composition match. Check the cited standards for the full acceptance limits.</p>
-    </aside>
-    <section aria-labelledby="table-title">
-      <h2 id="table-title">Alloy grades and composition</h2>
-      <p>Composition values are weight percentages. Al or Mg is the balance. The table lists selected elements.</p>
-      <div id="filters" class="controls" hidden>
-        <label class="control">Search grades and compositions<input id="grade-search" type="search" placeholder="A356, ZL205A, EN AC-42100" autocomplete="off"></label>
-        <label class="control">Alloy family<select id="family"><option value="all">All</option><option value="aluminum">Cast Aluminum (GB/T 1173)</option><option value="magnesium">Cast Magnesium (GB/T 1177)</option></select></label>
-      </div>
-      <p id="result-count" class="results" role="status" hidden></p>
-      <div class="table-wrap" role="region" aria-label="Scrollable alloy grade table" tabindex="0">
-        <table aria-labelledby="table-title">
-          <thead><tr><th scope="col">GB grade</th><th scope="col">Chemical name</th><th scope="col">System</th><th scope="col">Key composition, wt %</th><th scope="col">ASTM / AA (UNS)</th><th scope="col">EN / ISO</th><th scope="col">JIS</th><th scope="col">Composition match</th><th scope="col">Technical guide</th></tr></thead>
-          <tbody>
-          <tr data-family="aluminum"><th scope="row">ZL101</th><td>ZAlSi7Mg</td><td>Al-Si-Mg</td><td>Si 6.5-7.5; Mg 0.25-0.45; Cu &lt;=0.2; Fe &lt;=0.5</td><td>356.0 / A356.0 (A03560/A13560)</td><td>AC-42000 / 42100 AlSi7Mg</td><td>AC4C</td><td>close</td><td><a href="https://yiruialloy.com/zl101-zl104-zl105-cast-aluminum-alloy-guide/">ZL101 / ZL104 / ZL105 guide</a></td></tr>
-          <tr data-family="aluminum"><th scope="row">ZL101A</th><td>ZAlSi7MgA</td><td>Al-Si-Mg</td><td>Si 6.5-7.5; Mg 0.25-0.45; Ti 0.08-0.20; Fe &lt;=0.2</td><td>A356.0 (A13560)</td><td>AC-42100 AlSi7Mg0.3</td><td>AC4CH</td><td>near-exact</td><td><a href="https://yiruialloy.com/a356-aluminum-casting-alloy/">A356 / ZL101A guide</a></td></tr>
-          <tr data-family="aluminum"><th scope="row">ZL102</th><td>ZAlSi12</td><td>Al-Si</td><td>Si 10.0-13.0; Cu &lt;=0.30; Fe &lt;=0.7</td><td>413.0 / A413.0 (A04130/A14130)</td><td>AC-44000 / 44100</td><td>AC3A</td><td>close</td><td><a href="https://yiruialloy.com/alsi12-lm6-aluminum-casting-alloy/">AlSi12 / LM6 guide</a></td></tr>
-          <tr data-family="aluminum"><th scope="row">ZL104</th><td>ZAlSi9Mg</td><td>Al-Si-Mg</td><td>Si 8.0-10.5; Mg 0.17-0.35; Mn 0.2-0.5; Fe &lt;=0.6</td><td>A360.0 (A13600); ~359.0</td><td>AC-43300 AlSi9Mg</td><td>AC4A</td><td>approx<br><small>A360 is HPDC with higher Fe; EN AC-43300 closer</small></td><td><a href="https://yiruialloy.com/zl101-zl104-zl105-cast-aluminum-alloy-guide/">ZL101 / ZL104 / ZL105 guide</a></td></tr>
-          <tr data-family="aluminum"><th scope="row">ZL105</th><td>ZAlSi5Cu1Mg</td><td>Al-Si-Cu-Mg</td><td>Si 4.5-5.5; Cu 1.0-1.5; Mg 0.4-0.6; Fe &lt;=0.6</td><td>355.0 / C355 (A03550)</td><td>AC-45300 AlSi5Cu1Mg</td><td>AC4D</td><td>close</td><td><a href="https://yiruialloy.com/355-c355-aluminum-casting-alloy/">355 / C355 guide</a></td></tr>
-          <tr data-family="aluminum"><th scope="row">ZL105A</th><td>ZAlSi5Cu1MgA</td><td>Al-Si-Cu-Mg</td><td>Si 4.5-5.5; Cu 1.0-1.5; Mg 0.4-0.55; Fe &lt;=0.2</td><td>A355.0 / 355.0</td><td>AC-45300</td><td>AC4D</td><td>close</td><td><a href="https://yiruialloy.com/355-c355-aluminum-casting-alloy/">355 / C355 guide</a></td></tr>
-          <tr data-family="aluminum"><th scope="row">ZL111</th><td>ZAlSi9Cu2Mg</td><td>Al-Si-Cu-Mg</td><td>Si 8.0-10.0; Cu 1.3-1.8; Mg 0.4-0.6; Ti 0.10-0.35</td><td>354.0 (A03540)</td><td>none clean</td><td>none</td><td>close<br><small>NOT AlSi8Cu3/AC-46200 - common name-based error</small></td><td><a href="https://yiruialloy.com/zl111-cast-aluminum-alloy/">ZL111 guide</a></td></tr>
-          <tr data-family="aluminum"><th scope="row">ZL114A</th><td>ZAlSi7Mg1A</td><td>Al-Si-Mg</td><td>Si 6.5-7.5; Mg 0.45-0.75; Ti 0.10-0.20; Be &lt;=0.07</td><td>A357.0 (A13570)</td><td>AC-42200 AlSi7Mg0.6</td><td>AC4CH-mod</td><td>close</td><td><a href="https://yiruialloy.com/a357-aluminum-casting-alloy/">A357 / ZL114A guide</a></td></tr>
-          <tr data-family="aluminum"><th scope="row">ZL116</th><td>ZAlSi8MgBe</td><td>Al-Si-Mg-Be</td><td>Si 6.5-8.5; Mg 0.35-0.55; Be 0.15-0.40</td><td>~A357 family</td><td>none</td><td>none</td><td>approx/none</td><td><a href="https://yiruialloy.com/chinese-gb-casting-alloy-western-equivalents/">GB composition reference guide</a></td></tr>
-          <tr data-family="aluminum"><th scope="row">ZL201</th><td>ZAlCu5Mn</td><td>Al-Cu-Mn</td><td>Cu 4.5-5.3; Mn 0.6-1.0; Ti 0.15-0.35</td><td>~204.0 / 295.0 (Al-Cu4)</td><td>AC-21100 AlCu4Ti</td><td>AC1B</td><td>approx<br><small>Western grades are Cu4</small></td><td><a href="https://yiruialloy.com/zl201-aluminum-copper-casting-alloy/">ZL201 / ZL201A guide</a></td></tr>
-          <tr data-family="aluminum"><th scope="row">ZL201A</th><td>ZAlCu5MnA</td><td>Al-Cu-Mn</td><td>Cu 4.8-5.3; Mn 0.6-1.0; Cd 0.15-0.25; Fe &lt;=0.15</td><td>~206.0 / A206.0</td><td>none</td><td>none</td><td>approx</td><td><a href="https://yiruialloy.com/zl201-aluminum-copper-casting-alloy/">ZL201 / ZL201A guide</a></td></tr>
-          <tr data-family="aluminum"><th scope="row">ZL205A</th><td>ZAlCu5MnCdVTiB</td><td>Al-Cu (micro-alloyed)</td><td>Cu 4.6-5.3; Mn 0.3-0.5; Cd; V; Zr; B</td><td>none (nearest 206.0/A206.0)</td><td>none</td><td>none</td><td>none<br><small>China/aerospace proprietary - no Western equivalent</small></td><td><a href="https://yiruialloy.com/zl205a-high-strength-aluminum-copper-casting/">ZL205A guide</a></td></tr>
-          <tr data-family="aluminum"><th scope="row">ZL301</th><td>ZAlMg10</td><td>Al-Mg</td><td>Mg 9.5-11.0; Si &lt;=0.30; Be 0.03-0.10</td><td>520.0 (A05200)</td><td>~AC-51300 AlMg9</td><td>AC7B</td><td>close</td><td><a href="https://yiruialloy.com/chinese-gb-casting-alloy-western-equivalents/">GB composition reference guide</a></td></tr>
-          <tr data-family="aluminum"><th scope="row">ZL401</th><td>ZAlZn11Si7</td><td>Al-Zn-Si</td><td>Zn 9.0-13.0; Si 6.0-8.0; Mg 0.1-0.3</td><td>none direct</td><td>none</td><td>none</td><td>approx/none</td><td><a href="https://yiruialloy.com/chinese-gb-casting-alloy-western-equivalents/">GB composition reference guide</a></td></tr>
-          <tr data-family="magnesium"><th scope="row">ZM1</th><td>ZMgZn5Zr</td><td>Mg-Zn-Zr</td><td>Zn 3.5-5.5; Zr &gt;=0.5</td><td>ZK51A (M16510)</td><td>MCMgZn6Zr family</td><td>MC6</td><td>exact</td><td><a href="https://yiruialloy.com/zk51a-magnesium-casting-alloy/">ZK51A / ZM1 guide</a></td></tr>
-          <tr data-family="magnesium"><th scope="row">ZM2</th><td>ZMgZn4RE1Zr</td><td>Mg-Zn-RE-Zr</td><td>Zn 3.5-5.0; RE(Ce) 0.75-1.75; Zr 0.5-1.0</td><td>ZE41A (M16410) = Elektron RZ5</td><td>MC35110</td><td>—</td><td>exact/near-exact</td><td><a href="https://yiruialloy.com/ze41a-zm2-magnesium-casting-alloy/">ZE41A / ZM2 guide</a></td></tr>
-          <tr data-family="magnesium"><th scope="row">ZM3</th><td>ZMgRE3ZnZr</td><td>Mg-RE-Zn-Zr (Ce)</td><td>RE(Ce) 2.5-4.0; Zn 0.2-0.7; Zr 0.4-1.0</td><td>EZ33A (M12330) family</td><td>MC65120</td><td>—</td><td>approx<br><small>low Zn</small></td><td><a href="https://yiruialloy.com/ez33a-magnesium-casting-alloy/">EZ33A comparison guide</a></td></tr>
-          <tr data-family="magnesium"><th scope="row">ZM4</th><td>ZMgRE3Zn2Zr</td><td>Mg-RE-Zn-Zr (Ce)</td><td>RE 2.5-4.0; Zn 2.0-3.0; Zr 0.5-1.0</td><td>EZ33A (M12330)</td><td>MC65120</td><td>—</td><td>close</td><td><a href="https://yiruialloy.com/ez33a-magnesium-casting-alloy/">EZ33A comparison guide</a></td></tr>
-          <tr data-family="magnesium"><th scope="row">ZM5</th><td>ZMgAl8Zn</td><td>Mg-Al-Zn</td><td>Al 7.5-9.0; Zn 0.2-0.8; Mn 0.15-0.50</td><td>AZ91C/E (M11914/M11919)</td><td>MCMgAl9Zn1</td><td>MC2</td><td>close<br><small>between AZ81A and AZ91</small></td><td><a href="https://yiruialloy.com/az91-magnesium-casting-alloy-guide/">AZ91 / ZM5 guide</a></td></tr>
-          <tr data-family="magnesium"><th scope="row">ZM6</th><td>ZMgNd2ZnZr</td><td>Mg-RE-Zn-Zr (Nd)</td><td>Nd 2.0-3.0; Zn 0.2-0.7; Zr 0.4-1.0</td><td>EZ33A (M12330) analog</td><td>MC65120 (indicative)</td><td>—</td><td>approx<br><small>NOT ZE41A; true 1:1 is Russian ML10</small></td><td><a href="https://yiruialloy.com/ez33a-magnesium-casting-alloy/">EZ33A comparison guide</a></td></tr>
-          <tr data-family="magnesium"><th scope="row">ZM7</th><td>ZMgZn8AgZr</td><td>Mg-Zn-Ag-Zr</td><td>Zn 7.5-9.0; Ag 0.6-1.2; Zr 0.5-1.0</td><td>none clean (nearest ZK61A no Ag)</td><td>none</td><td>none</td><td>none<br><small>China-proprietary</small></td><td><a href="https://yiruialloy.com/chinese-gb-casting-alloy-western-equivalents/">GB composition reference guide</a></td></tr>
-          <tr data-family="magnesium"><th scope="row">ZM10</th><td>ZMgAl10Zn</td><td>Mg-Al-Zn</td><td>Al 9.0-10.2; Zn 0.6-1.2; Mn 0.1-0.5</td><td>AZ91C/E (Zn/Mn); AZ92A (Al)</td><td>~MCMgAl9Zn1</td><td>—</td><td>close<br><small>high Al</small></td><td><a href="https://yiruialloy.com/az91-magnesium-casting-alloy-guide/">AZ91 comparison guide</a></td></tr>
-          </tbody>
-        </table>
-      </div>
-    </section>
-    <section class="corrections" aria-labelledby="corrections-title">
-      <h2 id="corrections-title">Composition caveats</h2>
-      <ul>
-        <li>ZL111 is close to 354.0. AlSi8Cu3 / EN AC-46200 has a different copper and magnesium composition.</li>
-        <li>ZL104 is closer to EN AC-43300 by composition. A360.0 is a higher-iron high-pressure die-casting grade.</li>
-        <li>ZL205A has no direct Western equivalent. 206.0/A206.0 is a nearby Al-Cu family reference.</li>
-        <li>ZM6 is an Nd-bearing, low-zinc EZ33A-type analog. ZE41A/RZ5 is a Ce-bearing, higher-zinc alloy.</li>
-        <li>ZM5 is commonly compared with AZ91C. Its composition sits between AZ81A and AZ91.</li>
-      </ul>
-    </section>
-  </main>
-  <footer>
-    <div class="wrap">
-      <p>Need sand or investment castings in these GB/ASTM grades? <a href="https://yiruialloy.com/aluminum-casting-quote/">Request Engineer Drawing Review</a></p>
-      <p><a href="https://yiruialloy.com/chinese-gb-casting-alloy-western-equivalents/">Full composition guide</a> · <a href="https://github.com/Ben15155/alloy-grade-crossref">GitHub source</a> · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
-    </div>
-  </footer>
-  <script>
-    const query = document.getElementById('grade-search');
-    const family = document.getElementById('family');
-    const result = document.getElementById('result-count');
-    const normalize = text => text.toLowerCase().replace(/[^a-z0-9]/g, '');
-    const rows = Array.from(document.querySelectorAll('tbody tr'), row => ({
-      element: row,
-      metal: row.dataset.family,
-      terms: normalize(`${row.dataset.family} ASTM AA EN ISO JIS ${row.textContent}`),
-    }));
-    function filterRows() {
-      const terms = query.value.trim().split(/\s+/).map(normalize).filter(Boolean);
-      const whole = normalize(query.value);
-      let visible = 0;
-      for (const row of rows) {
-        const matchesQuery = row.terms.includes(whole) || terms.every(term => row.terms.includes(term));
-        const matchesFamily = family.value === 'all' || row.metal === family.value;
-        row.element.hidden = !(matchesQuery && matchesFamily);
-        if (!row.element.hidden) visible += 1;
-      }
-      result.textContent = visible ? `${visible} of ${rows.length} grades` : 'No grades match this search.';
-    }
-    query.addEventListener('input', filterRows);
-    family.addEventListener('change', filterRows);
-    document.getElementById('filters').hidden = false;
-    result.hidden = false;
-    filterRows();
-  </script>
+<div class="wrap">
+<header>
+ <h1>China GB ↔ Western Cast-Alloy Grade Cross-Reference</h1>
+ <p class="sub">Chinese GB cast <b>aluminum (ZL, GB/T 1173)</b> and <b>magnesium (ZM, GB/T 1177)</b> grades vs their nearest <b>ASTM/AA, EN&nbsp;1706/1753 and JIS</b> equivalents — matched <b>by chemical composition, not by name</b>. Open dataset, CC&nbsp;BY&nbsp;4.0.</p>
+ <p class="by">Compiled &amp; maintained by <a href="https://yiruialloy.com">YIRUI Alloy (Jiaozuo Yirui Alloy Material Co., Ltd.)</a> — magnesium &amp; aluminum alloy casting foundry in Jiaozuo, China (Est. 2006-10-11 · USCC <code>91410823794265595X</code>).</p>
+ <div class="downloads">
+  <a class="pill" href="alloy-grade-crossref.csv">Download CSV (22 grades)</a>
+  <a class="pill" href="alloy-grade-crossref.json">Download JSON</a>
+  <a class="pill" href="CITATION.cff">CITATION.cff</a>
+  <a class="pill" href="https://yiruialloy.com/chinese-gb-casting-alloy-western-equivalents/">Full Engineering Guide (EN)</a>
+  <a class="pill" href="https://ben15155.github.io/cathodic-protection-engineering-notes/">Companion CP Notes Repo</a>
+ </div>
+</header>
+
+<div class="note">
+ <b>How to read this table.</b> Equivalents are the <b>nearest grade by composition</b>, not a guaranteed 1:1 drop-in substitution. Only two cast pairs are genuinely exact: <b>ZM1 → ZK51A</b> and <b>ZM2 → ZE41A</b>. The binding acceptance document for any order is the <b>spectrometer-verified GB/T or EN 10204 Type 3.1 material certificate</b>. Always confirm impurity ceilings (Fe, Cu, Ni, Be) for your application.
+</div>
+
+<div class="search-bar">
+ <label for="gradeFilter" class="search-meta"><b>Quick filter:</b></label>
+ <input id="gradeFilter" type="search" placeholder="Filter by grade, UNS, standard or element (e.g. A356, ZL101A, AZ91, ZE41, AC-42100, Nd)..." autocomplete="off">
+ <span id="filterCount" class="search-meta">Showing 22 of 22 grades</span>
+</div>
+
+<h2>1. Cast Aluminum — GB/T 1173 (ZL grades)</h2>
+<p class="sub">Al = balance. "≤" indicates maximum impurity ceiling.</p>
+<div class="table-wrap">
+<table class="grade-table">
+<thead><tr><th>GB grade</th><th>Chemical name</th><th>Key composition (wt %)</th><th>ASTM / AA (UNS)</th><th>EN 1706</th><th>JIS</th><th>Match</th></tr></thead>
+<tbody>
+<tr><td><b class="g">ZL101</b></td><td>ZAlSi7Mg</td><td>Si 6.5–7.5 · Mg 0.25–0.45 · Cu ≤0.2 · Fe ≤0.5</td><td>356.0 / A356.0 (A03560/A13560)</td><td>AC-42000 / 42100 AlSi7Mg</td><td>AC4C</td><td>close</td></tr>
+<tr><td><b class="g">ZL101A</b></td><td>ZAlSi7MgA</td><td>Si 6.5–7.5 · Mg 0.25–0.45 · Ti 0.08–0.20 · Fe ≤0.2</td><td><b>A356.0</b> (A13560)</td><td><b>AC-42100</b> AlSi7Mg0.3</td><td>AC4CH</td><td>near-exact</td></tr>
+<tr><td><b class="g">ZL102</b></td><td>ZAlSi12</td><td>Si 10.0–13.0 · Cu ≤0.30 · Fe ≤0.7</td><td>413.0 / A413.0 (A04130/A14130)</td><td>AC-44000 / 44100</td><td>AC3A</td><td>close</td></tr>
+<tr><td><b class="g">ZL104</b></td><td>ZAlSi9Mg</td><td>Si 8.0–10.5 · Mg 0.17–0.35 · Mn 0.2–0.5 · Fe ≤0.6</td><td>A360.0 (A13600); ~359.0</td><td><b>AC-43300</b> AlSi9Mg</td><td>AC4A</td><td>approx (A360 is HPDC, high Fe)</td></tr>
+<tr><td><b class="g">ZL105</b></td><td>ZAlSi5Cu1Mg</td><td>Si 4.5–5.5 · Cu 1.0–1.5 · Mg 0.4–0.6 · Fe ≤0.6</td><td>355.0 / C355 (A03550)</td><td>AC-45300 AlSi5Cu1Mg</td><td>AC4D</td><td>close</td></tr>
+<tr><td><b class="g">ZL105A</b></td><td>ZAlSi5Cu1MgA</td><td>Si 4.5–5.5 · Cu 1.0–1.5 · Mg 0.4–0.55 · Fe ≤0.2</td><td>A355.0 / 355.0</td><td>AC-45300</td><td>AC4D</td><td>close</td></tr>
+<tr><td><b class="g">ZL111</b></td><td>ZAlSi9Cu2Mg</td><td>Si 8.0–10.0 · <b>Cu 1.3–1.8</b> · <b>Mg 0.4–0.6</b> · Ti 0.10–0.35</td><td><b>354.0</b> (A03540)</td><td>(no clean EN)</td><td>(none)</td><td>close ⚠️ not AlSi8Cu3</td></tr>
+<tr><td><b class="g">ZL114A</b></td><td>ZAlSi7Mg1A</td><td>Si 6.5–7.5 · <b>Mg 0.45–0.75</b> · Ti 0.10–0.20 · Be ≤0.07</td><td>A357.0 (A13570)</td><td>AC-42200 AlSi7Mg0.6</td><td>AC4CH-mod</td><td>close</td></tr>
+<tr><td><b class="g">ZL116</b></td><td>ZAlSi8MgBe</td><td>Si 6.5–8.5 · Mg 0.35–0.55 · <b>Be 0.15–0.40</b></td><td>≈A357 family</td><td>(none)</td><td>—</td><td>approx / none</td></tr>
+<tr><td><b class="g">ZL201</b></td><td>ZAlCu5Mn</td><td><b>Cu 4.5–5.3</b> · Mn 0.6–1.0 · Ti 0.15–0.35</td><td>~204.0 / 295.0 (Al-Cu4)</td><td>AC-21100 AlCu4Ti</td><td>AC1B</td><td>approx (West is Cu4)</td></tr>
+<tr><td><b class="g">ZL201A</b></td><td>ZAlCu5MnA</td><td>Cu 4.8–5.3 · Mn 0.6–1.0 · Cd 0.15–0.25 · Fe ≤0.15</td><td>~206.0 / A206.0</td><td>(none)</td><td>—</td><td>approx</td></tr>
+<tr><td><b class="g">ZL205A</b></td><td>ZAlCu5MnCdVTiB</td><td>Cu 4.6–5.3 · Mn 0.3–0.5 · <b>Cd · V · Zr · B</b></td><td><b>no Western equivalent</b> (nearest 206.0/A206)</td><td>none</td><td>none</td><td><b>none</b> — China-proprietary</td></tr>
+<tr><td><b class="g">ZL301</b></td><td>ZAlMg10</td><td><b>Mg 9.5–11.0</b> · Si ≤0.30 · Be 0.03–0.10</td><td>520.0 (A05200)</td><td>~AC-51300 AlMg9</td><td>AC7B</td><td>close</td></tr>
+<tr><td><b class="g">ZL401</b></td><td>ZAlZn11Si7</td><td><b>Zn 9.0–13.0 · Si 6.0–8.0</b> · Mg 0.1–0.3</td><td>(no direct match)</td><td>none</td><td>—</td><td>approx / none</td></tr>
+</tbody>
+</table>
+</div>
+
+<h2>2. Cast Magnesium — GB/T 1177 (ZM grades)</h2>
+<p class="sub">Mg = balance.</p>
+<div class="table-wrap">
+<table class="grade-table">
+<thead><tr><th>GB grade</th><th>Chemical name</th><th>System</th><th>Key composition (wt %)</th><th>ASTM (UNS)</th><th>EN/ISO</th><th>Match</th></tr></thead>
+<tbody>
+<tr><td><b class="g">ZM1</b></td><td>ZMgZn5Zr</td><td>Mg-Zn-Zr</td><td>Zn 3.5–5.5 · Zr ≥0.5</td><td><b>ZK51A</b> (M16510); JIS MC6</td><td>MCMgZn6Zr family</td><td><b>exact</b></td></tr>
+<tr><td><b class="g">ZM2</b></td><td>ZMgZn4RE1Zr</td><td>Mg-Zn-RE-Zr</td><td>Zn 3.5–5.0 · RE(Ce) 0.75–1.75 · Zr 0.5–1.0</td><td><b>ZE41A</b> (M16410) = Elektron RZ5</td><td>MC35110</td><td><b>exact / near-exact</b></td></tr>
+<tr><td><b class="g">ZM3</b></td><td>ZMgRE3ZnZr</td><td>Mg-RE-Zn-Zr (Ce)</td><td>RE(Ce) 2.5–4.0 · Zn 0.2–0.7 · Zr 0.4–1.0</td><td>EZ33A (M12330) family</td><td>MC65120</td><td>approx (low Zn)</td></tr>
+<tr><td><b class="g">ZM4</b></td><td>ZMgRE3Zn2Zr</td><td>Mg-RE-Zn-Zr (Ce)</td><td>RE 2.5–4.0 · Zn 2.0–3.0 · Zr 0.5–1.0</td><td>EZ33A (M12330)</td><td>MC65120</td><td>close</td></tr>
+<tr><td><b class="g">ZM5</b></td><td>ZMgAl8Zn</td><td>Mg-Al-Zn</td><td>Al 7.5–9.0 · Zn 0.2–0.8 · Mn 0.15–0.50</td><td><b>AZ91C/E</b> (M11914/M11919); JIS MC2</td><td>MCMgAl9Zn1</td><td>close (between AZ81A↔AZ91)</td></tr>
+<tr><td><b class="g">ZM6</b></td><td>ZMgNd2ZnZr</td><td>Mg-RE-Zn-Zr (<b>Nd</b>)</td><td><b>Nd 2.0–3.0</b> · Zn 0.2–0.7 · Zr 0.4–1.0</td><td>EZ33A (M12330) analog</td><td>MC65120 (indic.)</td><td>approx ⚠️ not ZE41A</td></tr>
+<tr><td><b class="g">ZM7</b></td><td>ZMgZn8AgZr</td><td>Mg-Zn-Ag-Zr</td><td>Zn 7.5–9.0 · Ag 0.6–1.2 · Zr 0.5–1.0</td><td><b>no clean match</b> (nearest ZK61A, no Ag)</td><td>—</td><td><b>none</b> — China-proprietary</td></tr>
+<tr><td><b class="g">ZM10</b></td><td>ZMgAl10Zn</td><td>Mg-Al-Zn</td><td>Al 9.0–10.2 · Zn 0.6–1.2 · Mn 0.1–0.5</td><td>AZ91C/E (Zn/Mn); AZ92A (Al)</td><td>~MCMgAl9Zn1</td><td>close (high Al)</td></tr>
+</tbody>
+</table>
+</div>
+
+<h2>3. Key corrections (common mistakes in name-based tables)</h2>
+<ul>
+<li><b>ZL111 = 354.0</b> (close), <b>not</b> AlSi8Cu3 / EN AC-46200. By composition (Si9/Cu1.5/Mg0.5) it maps to 354.0; name-guessed tables that write AlSi8Cu3 (Cu~3%, no Mg requirement) are wrong.</li>
+<li><b>ZL205A has no Western equivalent</b> — Cd+V+Zr+B+Ti micro-alloyed high-strength Al-Cu, China-proprietary casting grade. At most "same 206/A206 Al-Cu family, but not a drop-in equivalent".</li>
+<li><b>ZM6 ≈ EZ33A-type analog</b> (Nd system, low Zn) — <b>not</b> ZE41A/RZ5 (which is high-Zn, Ce system — the opposite). A true 1:1 is ML10.</li>
+<li><b>ZM5 = AZ91C</b> by industry convention, but its mean composition sits nearer AZ81A (lower Zn). AZ80 is a wrought alloy — do not specify it for sand or investment castings.</li>
+<li><b>ZL104</b>: by composition EN AC-43300 is closer than A360 (A360 is a high-pressure die-casting alloy with higher Fe).</li>
+</ul>
+
+<h2>4. Multilingual Technical Guides &amp; Video Explainers</h2>
+<div class="grid-2">
+ <div class="card">
+  <h3>Full Cross-Reference Guides (4 Languages)</h3>
+  <ul>
+   <li>English: <a href="https://yiruialloy.com/chinese-gb-casting-alloy-western-equivalents/">Chinese GB Casting Alloys vs ASTM / EN / JIS</a></li>
+   <li>中文: <a href="https://yiruialloy.com/zh-cn/blog/chinese-gb-casting-alloy-western-equivalents/">中国国标铸造铝镁合金与欧美牌号对照指南</a></li>
+   <li>Deutsch: <a href="https://yiruialloy.com/de-de/blog/chinese-gb-casting-alloy-western-equivalents/">Chinesische GB-Gusslegierungen vs. EN / ASTM</a></li>
+   <li>日本語: <a href="https://yiruialloy.com/ja-jp/blog/chinese-gb-casting-alloy-western-equivalents/">中国GB鋳造アルミ・マグネシウム合金とJIS/ASTM対照</a></li>
+  </ul>
+ </div>
+ <div class="card">
+  <h3>Engineering Video Explainers (<a href="https://www.youtube.com/@YIRUIALLOY">@YIRUIALLOY</a>)</h3>
+  <ul>
+   <li><a href="https://www.youtube.com/watch?v=AKtR-pzGoLI">E33: Chinese GB Cast Mg &amp; Al Alloys vs ASTM &amp; EN</a></li>
+   <li><a href="https://www.youtube.com/watch?v=X48TqTcX87s">E62: ZL101, ZL104, ZL105 &amp; ZL111 vs A356 &amp; C355</a></li>
+   <li><a href="https://www.youtube.com/watch?v=wk6xbj-_PgQ">E55: ZL205A &amp; ZL201 High-Strength Al-Cu vs A357-T6</a></li>
+   <li><a href="https://www.youtube.com/watch?v=zmcc5CHp6ZU">E57: AZ91D Magnesium Casting Alloy &amp; T4 vs T6</a></li>
+   <li><a href="https://www.youtube.com/watch?v=9O850Z8WUz0">E29: WE43 vs AZ91D vs ZE41A (ZM2) Cast Magnesium</a></li>
+   <li><a href="https://www.youtube.com/watch?v=0h9_z2P_7S8">E157: 1,400 kg Gross Pour ZL101A / A356.0 Sand Casting</a></li>
+  </ul>
+ </div>
+</div>
+
+<div class="cta">
+ <b>Need any of these grades cast to drawing with OES spark-spectrometer chemistry and 6-method NDT?</b>
+ At YIRUI Alloy's 20,000 m² Jiaozuo foundry, melting, 3D-printed sand / low-pressure sand / gravity sand / lost-wax investment casting, T1–T6 heat treatment, and 6-method NDT run 100% in-house; finish CNC machining is executed by fixed long-term partner CNC plants under unified YIRUI billing and return-to-foundry final QA.<br>
+ → <a href="https://yiruialloy.com/products/magnesium-alloy-castings/">Magnesium alloy castings</a> ·
+ <a href="https://yiruialloy.com/capability/aluminum-alloy-casting/">Aluminum alloy casting</a> ·
+ <a href="https://yiruialloy.com/aluminum-casting-quote/">Upload STEP / PDF for engineering review</a>.
+</div>
+
+<div class="cite-box">
+ <b>How to Cite (CC BY 4.0):</b><br>
+ <code>YIRUI Alloy (Jiaozuo Yirui Alloy Material Co., Ltd.), 2026. China GB &lt;-&gt; Western Cast-Alloy Grade Cross-Reference (GB/T 1173 &amp; GB/T 1177). https://yiruialloy.com/chinese-gb-casting-alloy-western-equivalents/ (Repository: https://github.com/ben15155/alloy-grade-crossref)</code>
+</div>
+
+<footer>
+ <p>© 2026 YIRUI Alloy (Jiaozuo Yirui Alloy Material Co., Ltd. · 焦作市益瑞合金材料有限公司 · USCC <code>91410823794265595X</code> · Est. 2006-10-11). Data compiled from GB/T 1173, GB/T 1177, ASTM B26/B108/B80/B403, EN 1706/1753, and verified foundry melt records. Provided as a composition-matched engineering reference — confirm exact acceptance tolerances on your purchase order.</p>
+ <p>Licensed <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> — free to reuse <b>with explicit attribution to <a href="https://yiruialloy.com">YIRUI Alloy (yiruialloy.com)</a></b>. Machine-readable files: <a href="alloy-grade-crossref.csv">CSV</a> · <a href="alloy-grade-crossref.json">JSON</a> · <a href="CITATION.cff">CITATION.cff</a>.</p>
+</footer>
+</div>
+<script>
+(function(){
+  var inp = document.getElementById('gradeFilter');
+  var meta = document.getElementById('filterCount');
+  if (!inp || !meta) return;
+  var rows = Array.prototype.slice.call(document.querySelectorAll('.grade-table tbody tr'));
+  var total = rows.length;
+  inp.addEventListener('input', function(){
+    var q = inp.value.trim().toLowerCase();
+    var shown = 0;
+    rows.forEach(function(tr){
+      var ok = !q || tr.textContent.toLowerCase().indexOf(q) !== -1;
+      tr.classList.toggle('is-hidden', !ok);
+      if (ok) shown++;
+    });
+    meta.textContent = 'Showing ' + shown + ' of ' + total + ' grades';
+  });
+})();
+</script>
 </body>
 </html>

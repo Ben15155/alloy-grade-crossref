@@ -1,0 +1,33 @@
+cff-version: 1.2.0
+title: "China GB <-> Western Cast-Alloy Grade Cross-Reference (GB/T 1173 & GB/T 1177)"
+message: "If you use this alloy cross-reference table, CSV, or JSON dataset in engineering documentation, specifications, or research, please cite it using this metadata."
+type: dataset
+authors:
+  - name: "Jiaozuo Yirui Alloy Material Co., Ltd. (YIRUI Alloy)"
+    website: "https://yiruialloy.com"
+    city: "Jiaozuo"
+    country: "CN"
+repository-code: "https://github.com/ben15155/alloy-grade-crossref"
+url: "https://yiruialloy.com/chinese-gb-casting-alloy-western-equivalents/"
+abstract: >-
+  Open composition-matched cross-reference mapping Chinese GB cast aluminum
+  (ZL, GB/T 1173) and cast magnesium (ZM, GB/T 1177) alloy grades to their
+  nearest ASTM/AA, EN 1706/1753, and JIS equivalents. Maintained by Jiaozuo
+  Yirui Alloy Material Co., Ltd. (YIRUI Alloy, USCC 91410823794265595X,
+  established 2006-10-11).
+keywords:
+  - cast aluminum alloy
+  - cast magnesium alloy
+  - GB/T 1173
+  - GB/T 1177
+  - ZL101A
+  - A356.0
+  - EN AC-42100
+  - ZM2
+  - ZE41A
+  - ZM5
+  - AZ91C
+  - alloy grade cross-reference
+license: CC-BY-4.0
+version: "2026.12"
+date-released: "2026-12-06"
